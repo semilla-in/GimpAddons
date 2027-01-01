@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/semilla-in/GimpAddons/releases/latest"><b>Versión 1.0.0</b></a> · 1 de enero de 2027
+</p>
+
+<p align="center">
   <a href="https://github.com/topics/gimp"><code>gimp</code></a>
   <a href="https://github.com/topics/gimp-plugin"><code>gimp-plugin</code></a>
   <a href="https://github.com/topics/layers"><code>layers</code></a>
@@ -21,7 +25,12 @@ GIMP Add-ons es un conjunto de complementos para GIMP 3. Agregan al menú **Capa
 ## Descarga
 
 <p align="center">
-  <a href="https://github.com/semilla-in/GimpAddons/archive/refs/heads/main.zip"><img src="docs/descargar_gimp.png" alt="Descargar los complementos para GIMP 3" width="320"></a>
+  <a href="https://github.com/semilla-in/GimpAddons/releases/latest/download/GimpAddons.zip"><img src="docs/descargar_gimp.png" alt="Descargar los complementos para GIMP 3" width="320"></a>
+</p>
+
+<p align="center">
+  <a href="NOVEDADES.md"><img src="docs/enlace_novedades.png" alt="Novedades de cada versión" width="320"></a>
+  <a href="https://github.com/semilla-in/GimpAddons/releases"><img src="docs/enlace_versiones.png" alt="Versiones anteriores" width="320"></a>
 </p>
 
 ## Características
