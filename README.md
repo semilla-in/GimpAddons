@@ -72,6 +72,50 @@ Las mismas acciones están en el menú del panel **Capas**. Si combinas por erro
 
 Los complementos trabajan en tu computador y no envían nada por internet. Para repetir una exportación, guardan dentro de la imagen abierta la carpeta, las opciones y las capas usadas.
 
+## Preguntas frecuentes
+
+<details>
+<summary><b>¿Funciona con GIMP 2.10?</b></summary>
+
+No. Requiere GIMP 3. Se ha probado en GIMP 3.2.8 para Windows.
+
+</details>
+
+<details>
+<summary><b>Lo instalé y no aparece en el menú Capa. ¿Qué reviso?</b></summary>
+
+Que hayas copiado las carpetas completas, con su nombre original, en una de las ubicaciones que muestra **Editar** > **Preferencias** > **Carpetas** > **Complementos**. Después, cierra GIMP y vuelve a abrirlo.
+
+</details>
+
+<details>
+<summary><b>¿Por qué no puedo pulsar «Combinar capas seleccionadas»?</b></summary>
+
+Porque necesita dos o más capas seleccionadas. Agrégalas con Ctrl + clic en el panel **Capas**. Solo une las que estén visibles.
+
+</details>
+
+<details>
+<summary><b>¿Exportar modifica mis capas?</b></summary>
+
+No. El complemento trabaja sobre una copia. Combinar sí las une, pero Ctrl + Z devuelve las originales.
+
+</details>
+
+<details>
+<summary><b>¿Puedo repetir una exportación después de cerrar la imagen?</b></summary>
+
+No. La última exportación se recuerda solo mientras la imagen está abierta. Al abrirla de nuevo, usa primero **Exportar capas seleccionadas como PNG…**
+
+</details>
+
+<details>
+<summary><b>¿Puedo exportar en otro formato?</b></summary>
+
+No, solo en PNG, que conserva la transparencia.
+
+</details>
+
 ## Créditos y licencia
 
 GIMP Add-ons se distribuye con [licencia MIT](LICENSE), © 2026 semilla.in.
